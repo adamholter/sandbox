@@ -1,22 +1,41 @@
-# Secrets and local environment
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-
-# Qwen local state
-.qwen/
-
-# Editors and operating systems
-.DS_Store
-.idea/
-.vscode/
-
-# Common build artifacts
+```
+# Dependencies
 node_modules/
+
+# Build artifacts
 dist/
 build/
-coverage/
+*.min.js
+*.min.css
+*.bundle.js
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Python (if any Python files added later)
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+```

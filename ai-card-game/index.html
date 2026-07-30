@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Model Clash - Trading Card Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Main Menu -->
+        <div id="main-menu" class="screen active">
+            <div class="menu-header">
+                <h1>AI MODEL CLASH</h1>
+                <p class="subtitle">The Trading Card Game</p>
+            </div>
+            <div class="menu-buttons">
+                <button id="btn-play" class="menu-btn primary">Play vs AI</button>
+                <button id="btn-tutorial" class="menu-btn">Tutorial</button>
+                <button id="btn-learn" class="menu-btn">Learn the Game</button>
+                <button id="btn-settings" class="menu-btn">Settings</button>
+            </div>
+            <div class="menu-footer">
+                <p>Powered by Artificial Analysis Intelligence Index Data</p>
+            </div>
+        </div>
+
+        <!-- Learn the Game Screen -->
+        <div id="learn-screen" class="screen">
+            <div class="learn-container">
+                <h2>Learn the Game</h2>
+                <div class="learn-content">
+                    <section class="learn-section">
+                        <h3>🎯 Objective</h3>
+                        <p>Reduce your opponent's Health to 0 before they reduce yours! Each player starts with 30 Health.</p>
+                    </section>
+                    <section class="learn-section">
+                        <h3>💎 Mana System</h3>
+                        <p>Each turn you gain 1 Mana Crystal (up to 10). Mana refills every turn. Use mana to play cards!</p>
+                    </section>
+                    <section class="learn-section">
+                        <h3>🃏 Card Types</h3>
+                        <div class="card-types-grid">
+                            <div class="card-type-info">
+                                <span class="type-icon unit">⚔️</span>
+                                <strong>Unit Cards</strong>
+                                <p>AI Models that attack and defend. They have Attack and Health stats.</p>
+                            </div>
+                            <div class="card-type-info">
+                                <span class="type-icon spell">✨</span>
+                                <strong>Spell Cards</strong>
+                                <p>One-time effects like damage, healing, or buffs.</p>
+                            </div>
+                            <div class="card-type-info">
+                                <span class="type-icon trap">🪤</span>
+                                <strong>Trap Cards</strong>
+                                <p>Activated when opponent attacks or plays cards.</p>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="learn-section">
+                        <h3>📊 Card Stats</h3>
+                        <ul>
+                            <li><strong>Mana Cost:</strong> Top left - resources needed to play</li>
+                            <li><strong>Attack:</strong> Bottom left - damage dealt in combat</li>
+                            <li><strong>Health:</strong> Bottom right - hit points before destruction</li>
+                            <li><strong>Intelligence:</strong> Center - derived from AI's Intelligence Index</li>
+                        </ul>
+                    </section>
+                    <section class="learn-section">
+                        <h3>🏷️ Archetypes (Factions)</h3>
+                        <div class="archetype-list">
+                            <span class="archetype-tag mythos">Mythos</span>
+                            <span class="archetype-tag sovereign">Sovereign</span>
+                            <span class="archetype-tag nomad">Nomad</span>
+                            <span class="archetype-tag archon">Archon</span>
+                            <span class="archetype-tag warden">Warden</span>
+                            <span class="archetype-tag knight">Knight</span>
+                            <span class="archetype-tag artisan">Artisan</span>
+                            <span class="archetype-tag titan">Titan</span>
+                            <span class="archetype-tag navigator">Navigator</span>
+                            <span class="archetype-tag sparkwright">Sparkwright</span>
+                            <span class="archetype-tag alchemist">Alchemist</span>
+                            <span class="archetype-tag janus">Janus</span>
+                            <span class="archetype-tag strategist">Strategist</span>
+                            <span class="archetype-tag prodigy">Prodigy</span>
+                            <span class="archetype-tag goldsmith">Goldsmith</span>
+                            <span class="archetype-tag adept">Adept</span>
+                            <span class="archetype-tag chronicler">Chronicler</span>
+                            <span class="archetype-tag page">Page</span>
+                        </div>
+                    </section>
+                    <section class="learn-section">
+                        <h3>🔓 Open Source Tag</h3>
+                        <p>Open source models (green border) have lower mana costs but may have limitations. Closed source models (gold border) have more powerful effects.</p>
+                    </section>
+                    <section class="learn-section">
+                        <h3>⚔️ Combat</h3>
+                        <p>Units can attack the enemy directly or target enemy units. Attacking deals damage equal to Attack stat to both participants.</p>
+                    </section>
+                </div>
+                <button id="btn-back-from-learn" class="menu-btn">Back to Menu</button>
+            </div>
+        </div>
+
+        <!-- Tutorial Selection Screen -->
+        <div id="tutorial-screen" class="screen">
+            <div class="tutorial-container">
+                <h2>Tutorial Levels</h2>
+                <p class="tutorial-intro">Learn the game step-by-step with guided matches!</p>
+                <div class="tutorial-levels">
+                    <div class="tutorial-level" data-level="1">
+                        <div class="level-number">1</div>
+                        <h3>The Basics</h3>
+                        <p>Learn to play cards and understand mana</p>
+                        <span class="difficulty easy">Easy</span>
+                    </div>
+                    <div class="tutorial-level" data-level="2">
+                        <div class="level-number">2</div>
+                        <h3>Combat Training</h3>
+                        <p>Master attacking and defending with units</p>
+                        <span class="difficulty medium">Medium</span>
+                    </div>
+                    <div class="tutorial-level" data-level="3">
+                        <div class="level-number">3</div>
+                        <h3>Advanced Tactics</h3>
+                        <p>Use spells and traps strategically</p>
+                        <span class="difficulty hard">Hard</span>
+                    </div>
+                </div>
+                <button id="btn-back-from-tutorial" class="menu-btn">Back to Menu</button>
+            </div>
+        </div>
+
+        <!-- Play vs AI Screen -->
+        <div id="play-screen" class="screen">
+            <div class="play-container">
+                <h2>Play vs AI</h2>
+                <div class="difficulty-select">
+                    <button class="difficulty-btn" data-difficulty="novice">
+                        <span class="diff-icon">🌱</span>
+                        <h3>Novice</h3>
+                        <p>Learning AI - Makes random moves, forgiving gameplay</p>
+                    </button>
+                    <button class="difficulty-btn" data-difficulty="expert">
+                        <span class="diff-icon">🧠</span>
+                        <h3>Expert</h3>
+                        <p>Strategic AI - Optimizes plays, counters your strategy</p>
+                    </button>
+                </div>
+                <button id="btn-back-from-play" class="menu-btn">Back to Menu</button>
+            </div>
+        </div>
+
+        <!-- Settings Screen -->
+        <div id="settings-screen" class="screen">
+            <div class="settings-container">
+                <h2>Settings</h2>
+                <div class="settings-options">
+                    <div class="setting-row">
+                        <label for="master-volume">Master Volume</label>
+                        <input type="range" id="master-volume" min="0" max="100" value="70">
+                        <span id="volume-display">70%</span>
+                    </div>
+                    <div class="setting-row">
+                        <label for="sfx-volume">Sound Effects</label>
+                        <input type="range" id="sfx-volume" min="0" max="100" value="80">
+                        <span id="sfx-display">80%</span>
+                    </div>
+                    <div class="setting-row">
+                        <label for="music-volume">Music</label>
+                        <input type="range" id="music-volume" min="0" max="100" value="50">
+                        <span id="music-display">50%</span>
+                    </div>
+                </div>
+                <button id="btn-back-from-settings" class="menu-btn">Back to Menu</button>
+            </div>
+        </div>
+
+        <!-- Game Board Screen -->
+        <div id="game-screen" class="screen">
+            <div class="game-board">
+                <!-- Opponent Area -->
+                <div class="player-area opponent-area">
+                    <div class="player-info">
+                        <div class="avatar opponent-avatar">🤖</div>
+                        <div class="player-stats">
+                            <span class="player-name" id="opponent-name">AI Opponent</span>
+                            <div class="health-bar">
+                                <span class="health-icon">❤️</span>
+                                <span id="opponent-health">30</span>
+                            </div>
+                            <div class="mana-bar">
+                                <span class="mana-icon">💎</span>
+                                <span id="opponent-mana">0/0</span>
+                            </div>
+                        </div>
+                        <div class="deck-info">
+                            <span id="opponent-deck-count">20</span> cards
+                        </div>
+                    </div>
+                    <div class="hand opponent-hand" id="opponent-hand"></div>
+                    <div class="board opponent-board" id="opponent-board"></div>
+                </div>
+
+                <!-- Center Area -->
+                <div class="center-area">
+                    <div class="turn-indicator" id="turn-indicator">
+                        <span id="turn-text">Your Turn</span>
+                    </div>
+                    <div class="end-turn-btn" id="end-turn-btn">
+                        End Turn
+                    </div>
+                </div>
+
+                <!-- Player Area -->
+                <div class="player-area player-area-human">
+                    <div class="board player-board" id="player-board"></div>
+                    <div class="hand player-hand" id="player-hand"></div>
+                    <div class="player-info">
+                        <div class="avatar player-avatar">👤</div>
+                        <div class="player-stats">
+                            <span class="player-name">You</span>
+                            <div class="health-bar">
+                                <span class="health-icon">❤️</span>
+                                <span id="player-health">30</span>
+                            </div>
+                            <div class="mana-bar">
+                                <span class="mana-icon">💎</span>
+                                <span id="player-mana">0/0</span>
+                            </div>
+                        </div>
+                        <div class="deck-info">
+                            <span id="player-deck-count">20</span> cards
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tooltip -->
+                <div class="tooltip" id="game-tooltip"></div>
+
+                <!-- Tutorial Overlay -->
+                <div class="tutorial-overlay" id="tutorial-overlay">
+                    <div class="tutorial-popup">
+                        <h3 id="tutorial-title">Tutorial</h3>
+                        <p id="tutorial-message"></p>
+                        <button id="tutorial-next" class="menu-btn">Continue</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameover-screen" class="screen">
+            <div class="gameover-container">
+                <h2 id="gameover-title">Game Over</h2>
+                <p id="gameover-message"></p>
+                <div class="gameover-buttons">
+                    <button id="btn-play-again" class="menu-btn primary">Play Again</button>
+                    <button id="btn-menu-from-gameover" class="menu-btn">Main Menu</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/card-data.js"></script>
+    <script src="js/game-state.js"></script>
+    <script src="js/ai-opponent.js"></script>
+    <script src="js/tutorial.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
